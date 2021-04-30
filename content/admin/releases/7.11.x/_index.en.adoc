@@ -75,7 +75,7 @@ Cory Billington, Thanhlocpanda of <a href="https://vincss.net">VinCSS</a> ( Memb
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-{{% ghcontributors RustyDust topesantos gunnicom pgorod JanSiero duncanf95 jperez-murcia QuickCRM mayerelyashiv lehnerr tsitle dawid-zaroda tsummerer sweettbug3 mubat eliaski staganyi tsmgeek ebogaard %}}
+// RustyDust topesantos gunnicom pgorod JanSiero duncanf95 jperez-murcia QuickCRM mayerelyashiv lehnerr tsitle dawid-zaroda tsummerer sweettbug3 mubat eliaski staganyi tsmgeek ebogaard %}}
 
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
@@ -117,7 +117,7 @@ Important - Update 17 March 2021 - The upgrade patch has been updated to version
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-{{% ghcontributors Tuckan pgorod QuickCRM %}}
+// Tuckan pgorod QuickCRM %}}
 
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
@@ -225,7 +225,7 @@ Luis Noriega wizlynx group, M. Cory Billington (@_th3y), Hao Wang, QuickCRM, pgo
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-{{% ghcontributors tsitle matthewpoer tsummerer maaarghk pribeiro42 gouchaoer IBlasterus JanSiero dominicchinkh Abuelodelanada hannenule mayerelyashiv QuickCRM %}}
+// tsitle matthewpoer tsummerer maaarghk pribeiro42 gouchaoer IBlasterus JanSiero dominicchinkh Abuelodelanada hannenule mayerelyashiv QuickCRM %}}
 
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
@@ -335,7 +335,7 @@ _Special thanks to everyone who reporting the security issues addressed in this 
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-{{% ghcontributors gitbnw iDevIt007 QuickCRM lazka 604media marin-h ChangezKhan serfreeman1337 connorshea tsmgeek tsitle %}}
+// gitbnw iDevIt007 QuickCRM lazka 604media marin-h ChangezKhan serfreeman1337 connorshea tsmgeek tsitle %}}
 
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
@@ -547,7 +547,7 @@ _Special thanks to http://karmainsecurity.com/[Egidio Romano^] for reporting the
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-{{% ghcontributors re8260 connorshea marin-h ebogaard lazka crgrieve Abuelodelanada dominicchinkh kichloo %}}
+// re8260 connorshea marin-h ebogaard lazka crgrieve Abuelodelanada dominicchinkh kichloo %}}
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
 
@@ -763,7 +763,7 @@ _Released 04/11/2019_
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-{{% ghcontributors connorshea 604media tsummerer re8260 lazka Abuelodelanada dominicchinkh JanSiero QuickCRM HVStechnik lex111 Kishlin ognjen-petrovic ApatheticCosmos akshitsarin grahambrown11 00MB IvanArjona ozdemirburak mirajkovic steffinstanly %}}
+// connorshea 604media tsummerer re8260 lazka Abuelodelanada dominicchinkh JanSiero QuickCRM HVStechnik lex111 Kishlin ognjen-petrovic ApatheticCosmos akshitsarin grahambrown11 00MB IvanArjona ozdemirburak mirajkovic steffinstanly %}}
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
 
@@ -835,7 +835,7 @@ Plugin files are still usable in the same way as before – at `./include/Smarty
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-{{% ghcontributors JanSiero 604media connorshea %}}
+// JanSiero 604media connorshea %}}
 
 '''
 
@@ -929,7 +929,7 @@ _Released 31st July 2019_
 
 _Special thanks to all members for their contributions and participation in this release!_
 
-{{% ghcontributors connorshea lazka 604media marin-h gody01 Abuelodelanada eggsurplus sanchezfauste adriangibanelbtactic ebogaard %}}
+// connorshea lazka 604media marin-h gody01 Abuelodelanada eggsurplus sanchezfauste adriangibanelbtactic ebogaard %}}
 
 '''
 
@@ -1507,7 +1507,7 @@ In total, we have merged a **MASSIVE 69 PULL REQUESTS** with **24** of these fro
 Special thanks to LEAP-nishit and the following members for their contributions and participation in this release
 (in order of most Pull Requests contributed). +
 
-{{% ghcontributors lazka Abuelodelanada urdhvatech gmblake machinecha g-fantini Jorilx QuickCRM connorshea LionelBino hieuhoanghd jsamelko %}}
+// lazka Abuelodelanada urdhvatech gmblake machinecha g-fantini Jorilx QuickCRM connorshea LionelBino hieuhoanghd jsamelko %}}
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade.
 
@@ -1579,7 +1579,7 @@ Please https://suitecrm.com/download-latest-pre-release-suitecrm/[visit the offi
 
 _Special thanks to LEAP-nishit and the following members for their contributions and participation in this release!_
 
-{{% ghcontributors Abuelodelanada adriangibanelbtactic ApatheticCosmos ChangezKhan hieuhoanghd horus68 JanSiero Jorilx jsamelko lazka  likhobory LionelBino Mausino pribeiro42 urdhvatech %}}
+// Abuelodelanada adriangibanelbtactic ApatheticCosmos ChangezKhan hieuhoanghd horus68 JanSiero Jorilx jsamelko lazka  likhobory LionelBino Mausino pribeiro42 urdhvatech %}}
 
 To report any security issues please follow our Security Process and send them directly to us
 via email security@suitecrm.com
