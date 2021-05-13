@@ -8,6 +8,34 @@ weight: 9880
 :toclevels: 1
 :icons: font
 
+== 7.11.20
+
+_Released [add in]_
+
+=== icon:box-open[] Assets
+
+* https://github.com/salesagility/SuiteCRM/archive/v7.11.20.zip[*Source code* (zip)]
+* https://github.com/salesagility/SuiteCRM/archive/v7.11.20.tar.gz[*Source code* (tar.gz)]
+
+==== icon:lock[] Security
+
+* CVE: CVE-2018-19296 - PHPMailer upgrade - PR: https://github.com/salesagility/SuiteCRM/pull/9115[9115^]
+* CVE: CVE-2021-30130 - phpseclib - PR: https://github.com/salesagility/SuiteCRM/pull/9115[9115^]
+
+[discrete]
+
+==== icon:bug[] Bug Fixes
+
+* Issue: https://github.com/salesagility/SuiteCRM/issues/9106[9106^]
+
+=== icon:heart[] Community
+
+Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
+
+To report any security issues please follow our Security Process and send them directly to us via email security@suitecrm.com
+
+'''
+
 == 7.11.19
 
 _Released 28/04/2021_
