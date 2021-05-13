@@ -8,6 +8,48 @@ weight: 9890
 :toclevels: 1
 :icons: font
 
+== 7.10.31
+
+_Released [add in]_
+
+=== icon:box-open[] Assets
+
+* https://github.com/salesagility/SuiteCRM/archive/v7.10.31.zip[*Source code* (zip)]
+* https://github.com/salesagility/SuiteCRM/archive/v7.10.31.tar.gz[*Source code* (tar.gz)]
+
+==== icon:lock[] Security
+
+* CVE: CVE-2018-19296 - Upgrade PHPMailer - PR: https://github.com/salesagility/SuiteCRM/pull/9123[9123^]
+
+[discrete]
+
+==== icon:bug[] Bug Fixes
+
+* Issue: https://github.com/salesagility/SuiteCRM/issues/9106[9106^] - JSON Error in related field's popup
+* PR: https://github.com/salesagility/SuiteCRM/pull/9149[9149^] Issue: https://github.com/salesagility/SuiteCRM/issues/8319[8319^] - Multiple IMAP Inboxes
+* Fix Users index incompatible with MSSQL
+* Change populateDefaultValues fatal log on empty field_defs to warning
+* Fix theme display issues
+* Fix Missing local in FullCalender 3.10
+* Fix Php compatibility within Admin ConfigureTabs
+* Fix Email Address loading performance
+
+=== icon:heart[] Community
+
+_Special thanks to the following members for their contributions and participation in this release!_
+
+{{% ghcontributors nelem %}}
+
+_Special thanks to the following members for their contributions and participation in this release!_
+
+{{% ghcontributors Daniel Sundbeck %}}
+
+Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
+
+To report any security issues please follow our Security Process and send them directly to us via email security@suitecrm.com
+
+'''
+
 == 7.10.30
 
 _Released 28/04/2021_
