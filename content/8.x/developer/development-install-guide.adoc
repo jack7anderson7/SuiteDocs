@@ -4,11 +4,11 @@ weight: 30
 ---
 
 {{% notice info %}}
-The following documentation is for SuiteCRM Version 8+; to see documentation for Version 7, click link:/developer/introduction[here].
+The following documentation is for SuiteCRM Version 8+; to see documentation for Version 7, click link:../../../developer/introduction[here].
 {{% /notice %}}
 
 == Quick Start Guide
-For System Requirements see the compatibility matrix link:/8.x/admin/compatibility-matrix[here]
+For System Requirements see the compatibility matrix link:../../admin/compatibility-matrix[here]
 
 === Pre-Installation
 
@@ -26,15 +26,25 @@ All SuiteCRM-Core api calls depend on this (calls to `api/graphql`) if re-rewrit
 
 === Installation
 
-. Run `composer install` or for production `composer install --no-dev` in the root directory
+. Run `composer install` in the root directory
 . Run `yarn install` in the root directory
-. Run `composer install` or for production `composer install --no-dev` in legacy directory (`/public/legacy`)
-. Run legacy theme compile in the legacy directory (`/public/legacy`)
+. Run legacy theme compile in the root directory
+    - *NOTE:* the `./vendor/bin/pscss` is added as a composer dev dependency, so you need to run `composer install` *without* `--no-dev`
 +
 [source,bash]
 ----
-./vendor/bin/pscss -f compressed themes/suite8/css/Dawn/style.scss > themes/suite8/css/Dawn/style.css
+./vendor/bin/pscss -f compressed ./public/legacy/themes/suite8/css/Dawn/style.scss > ./public/legacy/themes/suite8/css/Dawn/style.css
 ----
+
+    - *NOTE:* Pre beta 2 steps
+    ** On SuiteCRM 8 Beta 2 version the legacy composer.json file has been aligned and unified into the Suite 8 composer.json file.
+    ** Hence, from Beta 2 onwards there is only one composer file under `{Suite 8 Root}/composer.json`.
+    ** For SuiteCRM 8 versions prior to Beta 2 you need to:
+    *** Run `composer install` in legacy directory (`/public/legacy`)
+    *** Run legacy theme compile in the legacy directory (`/public/legacy`)
+    **** *NOTE:* the `./vendor/bin/pscss` is added as a composer dev dependency, so you need to run `composer install` *without* `--no-dev`
+    ****`./vendor/bin/pscss -f compressed themes/suite8/css/Dawn/style.scss > themes/suite8/css/Dawn/style.css`
+
 . Set permissions (though these may need to be different depending on your setup)
 +
 [source,bash]
@@ -58,7 +68,7 @@ chmod +x bin/console
 . Run `./bin/console suitecrm:app:install` (or pass on the options, e.g. -u <admin_username>)
     - **Note:** before running the command make sure to create the database (the command will create the needed tables)
 
-. Re-set permissions
+. Re-set permissions on Suite 8 root folder
 
 +
 [source,bash]
