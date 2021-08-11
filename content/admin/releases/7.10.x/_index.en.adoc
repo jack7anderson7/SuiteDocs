@@ -47,7 +47,7 @@ Daniel Sundbeck
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-{{% ghcontributors nelem holdusback cekowu YonatanRosemarin %}}
+//{{% ghcontributors nelem holdusback cekowu YonatanRosemarin %}}
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
 
