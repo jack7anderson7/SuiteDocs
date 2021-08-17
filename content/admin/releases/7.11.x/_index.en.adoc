@@ -19,8 +19,8 @@ _Released TBD_
 
 ==== icon:lock[] Security
 
-https://cwe.mitre.org/data/definitions/1236.html[CWE-1236]: Improper Neutralization of Formula Elements in a CSV File
-https://cwe.mitre.org/data/definitions/284.html[CWE-284]: : Improper Access Control
+* https://cwe.mitre.org/data/definitions/1236.html[CWE-1236]: Improper Neutralization of Formula Elements in a CSV File
+* https://cwe.mitre.org/data/definitions/284.html[CWE-284]: : Improper Access Control
 
 [discrete]
 
@@ -51,6 +51,12 @@ https://cwe.mitre.org/data/definitions/284.html[CWE-284]: : Improper Access Cont
 * PR: https://github.com/salesagility/SuiteCRM/pull/9238[9238^] - Issue: https://github.com/salesagility/SuiteCRM/issues/9237[9237^] - Fix #9237 where dates in aow actions & conditions are not saved or displayed correctly
 * PR: https://github.com/salesagility/SuiteCRM/pull/9223[9223^] - Issue: https://github.com/salesagility/SuiteCRM/issues/6997[6997^] - User profile password auto-fill
 * PR: https://github.com/salesagility/SuiteCRM/pull/9182[9182^] - Allow filtering Survey campaigns
+* PR: https://github.com/salesagility/SuiteCRM/pull/8992[8992^] - Issue: https://github.com/salesagility/SuiteCRM/issues/8991[8991^] - Small bit of duplicate code
+* PR: https://github.com/salesagility/SuiteCRM/pull/9007[9007^] - Wrong spelling of AOR_Reports module
+* PR: https://github.com/salesagility/SuiteCRM/pull/9069[9069^] - Inline Edit: Help text containing quotes is not correctly displayed
+* PR: https://github.com/salesagility/SuiteCRM/pull/8613[8613^] - Improve Contacts Duplicate List
+* PR: https://github.com/salesagility/SuiteCRM/pull/8898[8898^] - Retrieve SuiteCRM version in get_server_info
+* PR: https://github.com/salesagility/SuiteCRM/pull/9250[9250^] - Resolving tests: Adding new attribute to CaseTest for sentAssignmentNotification as well as other Test
 
 === icon:heart[] Community
 
@@ -60,7 +66,7 @@ Hagai Wechsler
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-{{% ghcontributors horus68 gody01 QuickCRM tsmgeek tsitle amariussi adamjakab %}}
+{{% ghcontributors horus68 gody01 QuickCRM tsmgeek tsitle amariussi adamjakab robinson-j16 %}}
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
 
@@ -106,7 +112,7 @@ Daniel Sundbeck
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-//{{% ghcontributors cekowu nelem holdusback YonatanRosemarin %}}
+{{% ghcontributors cekowu nelem holdusback YonatanRosemarin %}}
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
 
@@ -181,7 +187,7 @@ Cory Billington, Thanhlocpanda of https://vincss.net[VinCSS^] (Member of Vingrou
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-// RustyDust topesantos gunnicom pgorod JanSiero duncanf95 jperez-murcia QuickCRM mayerelyashiv lehnerr tsitle dawid-zaroda tsummerer sweettbug3 mubat eliaski staganyi tsmgeek ebogaard %}}
+{{% ghcontributors RustyDust topesantos gunnicom pgorod JanSiero duncanf95 jperez-murcia QuickCRM mayerelyashiv lehnerr tsitle dawid-zaroda tsummerer sweettbug3 mubat eliaski staganyi tsmgeek ebogaard %}}
 
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
@@ -223,7 +229,7 @@ Important - Update 17 March 2021 - The upgrade patch has been updated to version
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-// Tuckan pgorod QuickCRM %}}
+{{% ghcontributors Tuckan pgorod QuickCRM %}}
 
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
@@ -331,7 +337,7 @@ Luis Noriega wizlynx group, M. Cory Billington (@_th3y), Hao Wang, QuickCRM, pgo
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-// tsitle matthewpoer tsummerer maaarghk pribeiro42 gouchaoer IBlasterus JanSiero dominicchinkh Abuelodelanada hannenule mayerelyashiv QuickCRM %}}
+{{% ghcontributors tsitle matthewpoer tsummerer maaarghk pribeiro42 gouchaoer IBlasterus JanSiero dominicchinkh Abuelodelanada hannenule mayerelyashiv QuickCRM %}}
 
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
@@ -441,7 +447,7 @@ _Special thanks to everyone who reporting the security issues addressed in this 
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-// gitbnw iDevIt007 QuickCRM lazka 604media marin-h ChangezKhan serfreeman1337 connorshea tsmgeek tsitle %}}
+{{% ghcontributors gitbnw iDevIt007 QuickCRM lazka 604media marin-h ChangezKhan serfreeman1337 connorshea tsmgeek tsitle %}}
 
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
@@ -653,7 +659,7 @@ _Special thanks to http://karmainsecurity.com/[Egidio Romano^] for reporting the
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-// re8260 connorshea marin-h ebogaard lazka crgrieve Abuelodelanada dominicchinkh kichloo %}}
+{{% ghcontributors re8260 connorshea marin-h ebogaard lazka crgrieve Abuelodelanada dominicchinkh kichloo %}}
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
 
@@ -869,7 +875,7 @@ _Released 04/11/2019_
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-// connorshea 604media tsummerer re8260 lazka Abuelodelanada dominicchinkh JanSiero QuickCRM HVStechnik lex111 Kishlin ognjen-petrovic ApatheticCosmos akshitsarin grahambrown11 00MB IvanArjona ozdemirburak mirajkovic steffinstanly %}}
+{{% ghcontributors connorshea 604media tsummerer re8260 lazka Abuelodelanada dominicchinkh JanSiero QuickCRM HVStechnik lex111 Kishlin ognjen-petrovic ApatheticCosmos akshitsarin grahambrown11 00MB IvanArjona ozdemirburak mirajkovic steffinstanly %}}
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
 
@@ -941,7 +947,7 @@ Plugin files are still usable in the same way as before – at `./include/Smarty
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-// JanSiero 604media connorshea %}}
+{{% ghcontributors JanSiero 604media connorshea %}}
 
 '''
 
@@ -1035,7 +1041,7 @@ _Released 31st July 2019_
 
 _Special thanks to all members for their contributions and participation in this release!_
 
-// connorshea lazka 604media marin-h gody01 Abuelodelanada eggsurplus sanchezfauste adriangibanelbtactic ebogaard %}}
+{{% ghcontributors connorshea lazka 604media marin-h gody01 Abuelodelanada eggsurplus sanchezfauste adriangibanelbtactic ebogaard %}}
 
 '''
 
@@ -1613,7 +1619,7 @@ In total, we have merged a **MASSIVE 69 PULL REQUESTS** with **24** of these fro
 Special thanks to LEAP-nishit and the following members for their contributions and participation in this release
 (in order of most Pull Requests contributed). +
 
-// lazka Abuelodelanada urdhvatech gmblake machinecha g-fantini Jorilx QuickCRM connorshea LionelBino hieuhoanghd jsamelko %}}
+{{% ghcontributors lazka Abuelodelanada urdhvatech gmblake machinecha g-fantini Jorilx QuickCRM connorshea LionelBino hieuhoanghd jsamelko %}}
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade.
 
@@ -1685,7 +1691,7 @@ Please https://suitecrm.com/download-latest-pre-release-suitecrm/[visit the offi
 
 _Special thanks to LEAP-nishit and the following members for their contributions and participation in this release!_
 
-// Abuelodelanada adriangibanelbtactic ApatheticCosmos ChangezKhan hieuhoanghd horus68 JanSiero Jorilx jsamelko lazka  likhobory LionelBino Mausino pribeiro42 urdhvatech %}}
+{{% ghcontributors Abuelodelanada adriangibanelbtactic ApatheticCosmos ChangezKhan hieuhoanghd horus68 JanSiero Jorilx jsamelko lazka  likhobory LionelBino Mausino pribeiro42 urdhvatech %}}
 
 To report any security issues please follow our Security Process and send them directly to us
 via email security@suitecrm.com
