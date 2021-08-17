@@ -60,9 +60,46 @@ Below are the zips of the raw source code.
 * Business Hours Page Styling Updated
 * AOS Settings Page Styling Updated
 
-==== Known Missing Features
+==== Missing Features:
 
-* Yet to be filled
+* Missing Currency dropdown from RecordView
+* No email preference integration to use inbuilt email client
+* Between Filter not showing for any non-date fields
+* No front-end install or upgrade process
+* Roles not currently fully featured in SuiteCRM8 front-end
+
+==== Feature Issues:
+
+* Adding fields via studio can cause errors
+* Products & Services Subpanel Insight does not operate as expected
+* "Select" button disappears when a record is linked on legacy Detail View, requiring a refresh to display as expected
+* The Calendar Popup doesn't load the Meeting/Call modules
+* Unable to import Email records to the History Subpanel for various modules
+* Tasks Top Widget shows ': -' when task is completed
+* Clicking on the Theme Name in Admin->Themes will take you to a blank page
+* If you select a 'Main Group' condition within Reports you cannot minimise any groups
+
+==== Styling Issues:
+
+* Long Module names push navbar along when selected
+* Security Groups Module doesn't have an "Overview" tab label
+* The Email actions button is using a mix of old and new styling
+* Case Updates do not wrap when long
+* The Products Editview Save/Cancel buttons do not match SuiteCRM8 styling
+* Validation styling appears incorrect for Security Groups and Roles
+* Password Management screen layout issues at low resolutions
+* Password Management minor styling issues
+* Homepage minor layout issues at low resolutions
+* Line item fields (workflow, quotes & invoices) require further styling adjustments
+* Clicking on the Edit icon on the ListView of Security Groups shows broken Save And Continue option as well as hidden buttons below (Only shows when there are multiple Security Groups in the CRM)
+* Several buttons require additional hover over colours
+* Text highlight colour inconsistent between some pages
+* Email line items checkboxes slightly misaligned and some minor layout issues
+* Email line items labels should be shown for each row at lower resolutions
+* Legacy date fields (Meetings, Calls etc) and calendar overlap.
+* Report Subpanel's require restyling.
+
+
 
 === icon:heart[] Community
 
