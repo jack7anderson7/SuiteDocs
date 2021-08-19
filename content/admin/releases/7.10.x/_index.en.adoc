@@ -55,7 +55,7 @@ _Released TBD_
 * PR: https://github.com/salesagility/SuiteCRM/pull/9069[9069^] - Inline Edit: Help text containing quotes is not correctly displayed
 * PR: https://github.com/salesagility/SuiteCRM/pull/8613[8613^] - Improve Contacts Duplicate List
 * PR: https://github.com/salesagility/SuiteCRM/pull/8898[8898^] - Retrieve SuiteCRM version in get_server_info
-* PR: https://github.com/salesagility/SuiteCRM/pull/9250[9250^] - Resolving tests: Adding new attribute to CaseTest for sentAssignmentNotification as well as other Test
+* PR: https://github.com/salesagility/SuiteCRM/pull/9255[9255^] - Issue: https://github.com/salesagility/SuiteCRM/issues/9236[9236^] - Fix issue with email attachments in emails not working
 
 === icon:heart[] Community
 
