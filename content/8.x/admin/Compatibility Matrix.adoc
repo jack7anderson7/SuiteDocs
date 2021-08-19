@@ -51,7 +51,7 @@ The following documentation is for SuiteCRM Version 8+; to see documentation on 
 
 === SuiteCRM 8.0-beta-2
 
-[[smaller-table-spacing-8]]
+[[smaller-table-spacing-9]]
 [cols="1s,2" ]
 |========
 
@@ -91,7 +91,7 @@ The following documentation is for SuiteCRM Version 8+; to see documentation on 
 
 === SuiteCRM 8.0-beta-1
 
-[[smaller-table-spacing-8]]
+[[smaller-table-spacing-10]]
 [cols="1s,2" ]
 |========
 
