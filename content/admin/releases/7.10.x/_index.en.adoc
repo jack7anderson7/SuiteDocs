@@ -40,7 +40,7 @@ Konstantin Damotsev
 
 _Special thanks to the following members for their contributions and participation in this release!_
 
-{{% schapsl tsmgeek %}}
+{{% ghcontributors schapsl tsmgeek %}}
 
 Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
 
