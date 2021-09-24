@@ -1,0 +1,49 @@
+---
+title: "7.12.x Releases"
+weight: 9880
+---
+
+:toc:
+:toc-title:
+:toclevels: 1
+:icons: font
+
+== 7.12.0
+
+_Released [date]_
+
+=== icon:box-open[] Assets
+
+* https://github.com/salesagility/SuiteCRM/archive/v7.12.0.zip[*Source code* (zip)]
+* https://github.com/salesagility/SuiteCRM/archive/v7.12.0.tar.gz[*Source code* (tar.gz)]
+
+==== icon:lock[] Security
+
+
+
+[discrete]
+
+==== icon:bug[] Bug Fixes
+
+* PR: https://github.com/salesagility/SuiteCRM/pull/9244[9244^] - PDF Engine Selection
+* PR: https://github.com/salesagility/SuiteCRM/pull/9185[9185^] - Noon Theme
+* PR: https://github.com/salesagility/SuiteCRM/pull/9208[9208^] - Implement standard PDF Engines
+* PR: https://github.com/salesagility/SuiteCRM/pull/9188[9188^] - Fix PDF_Lib constructors
+* PR: https://github.com/salesagility/SuiteCRM/pull/9187[9187^] - Composer 2.0
+* PR: https://github.com/salesagility/SuiteCRM/pull/9186[9186^] - Fix missing default config values
+* PR: https://github.com/salesagility/SuiteCRM/pull/9171[9171^] - Upgrade ElasticSearch to 7.x
+* PR: https://github.com/salesagility/SuiteCRM/pull/9170[9170^] - PHPUnit/Codeception Upgrade
+* PR: https://github.com/salesagility/SuiteCRM/pull/9159[9159^] - Implement standard SearchEngines
+* PR: https://github.com/salesagility/SuiteCRM/pull/9095[9095^] - Consolidate global search settings (AOD, Basic)
+* PR: https://github.com/salesagility/SuiteCRM/pull/9094[9094^] - Deprecate AOD (Lucene)
+* PR: https://github.com/salesagility/SuiteCRM/pull/9083[9083^] - Update minimum required PHP to v7.3.0
+* PR: https://github.com/salesagility/SuiteCRM/pull/9031[9031^] - Update minimum PHP requirement to 7.2.9
+
+
+=== icon:heart[] Community
+
+Please https://suitecrm.com/download[visit the official website] to find the appropriate upgrade package.
+
+To report any security issues please follow our Security Process and send them directly to us via email security@suitecrm.com
+
+'''
