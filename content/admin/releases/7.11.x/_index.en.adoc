@@ -27,7 +27,7 @@ _Released 20/08/2021_
 ==== icon:bug[] Bug Fixes
 
 * PR: https://github.com/salesagility/SuiteCRM/pull/9277[9277] - Issue - https://github.com/salesagility/SuiteCRM/issues/9269[9269] - Fix #9269 - edit view jumps to tab with validation error upon save,if hidden
-* PR: https://github.com/salesagility/SuiteCRM/pull/9259 - Issue: https://github.com/salesagility/SuiteCRM/issues/9269[9269] - Fix #9257 Adjusting references and tests to reflect updated GoogleAPIalias
+* PR: https://github.com/salesagility/SuiteCRM/pull/9259[9259] - Issue: https://github.com/salesagility/SuiteCRM/issues/9269[9269] - Fix #9257 Adjusting references and tests to reflect updated GoogleAPIalias
 * PR: https://github.com/salesagility/SuiteCRM/pull/9262[9262] - Fix #9262 - Add the Overview label to Security Groups detailview
 * PR: https://github.com/salesagility/SuiteCRM/pull/9286[9286] - Fix #9286 - EmailsComposeView.js Formatting
 * PR: https://github.com/salesagility/SuiteCRM/pull/9293[9293] - Fix #9293 - Error on audit save
