@@ -154,28 +154,23 @@ If followed the previous steps of installing and building SuiteCRM 8 then this f
 2. We want to either remove all the files within `public/legacy` or remove the folder `public/legacy` and recreate it.
 At the end of this step you should have an empty `public/legacy` folder that we will use to move your existing SuiteCRM 7 instance into.
 
-3. Move your current SuiteCRM 7 files from its root directory into the SuiteCRM 8  `<SuiteCRM-8-path>/public/legacy` folder.
-
+3. Move your current SuiteCRM 7 files from its root directory into the SuiteCRM 8 `<SuiteCRM-8-path>/public/legacy` folder.
 If using Linux you can use the following move command via command line.
-
-`mv {Suite-7 dir}/* {Suite-8 dir}/public/legacy`
+`mv [Suite-7 dir]/* [Suite-8 dir]/public/legacy`
 
 4. Set the correct permissions on the SuiteCRM 8 directory (Linux)
 
 5. Set the database configuration for SuiteCRM 8 instance.
 Locate the `env.local` file within the SuiteCRM 8 root directory and edit the DATABASE_URL variable to match your SuiteCRM 7 database's:
+`db_host_name db_user_name db_password db_post db_name db_port`
 
-db_host_name db_user_name db_password db_post db_name db_port
-
-7. Remove legacy composer references and libraries.
+6. Remove legacy composer references and libraries.
 Navigate to `public/legacy`  and remove both `composer.lock` and `composer.json` files.
 You need to also delete the vendor folder within `public/legacy`.
-
 SuiteCRM 8 has its own composer to manage it's packages which will also serve the SuiteCRM 7 legacy instance.
-
 *Note: If you have any customisations to the legacy composer file you will need to manually bring these across to the Suite-8 composer file before deletion.
 
-8. You should now be able to log into the SuiteCRM 8 instance and set the SuiteCRM 8 theme as default.
+7. You should now be able to log into the SuiteCRM 8 instance and set the SuiteCRM 8 theme as default.
 Launch your browser and enter the following URL:
 
 http://<yourServer>/<yourSuiteCRM8Directory>/
