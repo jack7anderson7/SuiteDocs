@@ -1,0 +1,212 @@
+---
+title: Suite 8 Migration Guide
+weight: 10
+---
+
+== Pre Install Steps
+
+=== Upgrade existing SuiteCRM Instance to 7.12
+
+Before continuing to migrate to SuiteCRM 8 ensure you retain a copy of your instance's files and data.
+
+To migrate to SuiteCRM 8 it is required that you upgrade your SuiteCRM instance to SuiteCRM 7.12.x.
+SuiteCRM 7.12.x contains essential scripts, database changes and tools that transforms your data and studio changes to work with the new SuiteCRM 8 infrastructure.
+You can find the SuiteCRM 7.12.x packages on the SuiteCRM website or SourceForge.
+For more information on how to upgrade your instance of SuiteCRM please check out here  [link the upgrade wizard info].
+After installing the upgrade package to Suite 7.12.x ensure that the instance's version is correct and functionality works as expected.
+You can confirm your SuiteCRM version number by visiting the About page via the User Menu.
+
+[cols="1,1"]
+|===
+| Requirement | Version
+
+|PHP
+|7.3+
+
+|Mariadb
+|10.2+
+
+|Angular CLI
+|11+
+
+|MySQL
+|5.6-5.7
+
+|Node.js
+|10
+
+|yarn
+|1.22.10+
+
+|Apache
+|2.4
+|===
+
+=== Pre Installation
+
+On your SuiteCRM 8 environment /  server, please ensure you have all the minimal requirements for SuiteCRM 8 as well as Suite 7.12.x.
+View SuiteCRM 7.12.x compatibility matrix here:
+
+Setup PHP, MySQL (or other listed database)  and Apache.
+Install composer.
+Install node.
+Install angular cli.
+Install yarn.
+
+== Setting up SuiteCRM 8
+
+=== Downloading and Installing
+
+Visit the product’s website to download the SuiteCRM 8 Installer [link to installer]
+
+GitHub
+
+SuiteCRM is also available on GitHub at github.com/salesagility/SuiteCRM.
+Each SuiteCRM version is tagged so you can easily grab the version you need.
+
+Copying SuiteCRM files to web server
+
+Once your SuiteCRM 8 package has downloaded, you will need to unzip the files and set permissions required for the installation process.
+The following steps explain in detail the prerequisites to setting up your SuiteCRM 8 files for installation:
+
+Locate the directory on the web server in which the SuiteCRM 8 directory will be located (most commonly the root directory, or within a subdirectory).
+
+Unzip SuiteCRM into the directory selected in Step 1. This creates a “SuiteCRM” directory within your selected parent directory.
+
+At this stage, you may wish to rename the default “SuiteCRM” directory.
+
+== Build SuiteCRM 8
+
+Once you have successfully copied the SuiteCRM 8 files to your web server you need to build the SuiteCRM 8 application.
+
+When building your application please ensure that you do not rush this.
+Please follow all the steps slowly ensuring that all the steps are followed correctly.
+When building your SuiteCRM 8 application you will be asked to setup a database, this will be a dummy database and not the final one that your SuiteCRM 8 instance will be using.
+So when entering the details for the database, the main things that you will need to ensure are fully correct are the database username and password.
+
+* Composer install
+* Yarn install
+* Compile SuiteCRM theme
+* Set permissions
+* Create empty SuiteCRM 8 database (this is a throw away database as we will re-connect your existing production database at a later stage)
+* Run the yarn commands so that everything in your SuiteCRM 8 instance compiles correctly.
+If you would like a develop environment please ensure that you follow the steps for that accordingly.
+* Run composer dumpautload
+* Re-run Permissions
+* Update your Document Root to look for your SuiteCRM 8 instance and ensure that you are pointed to the public directory.
+
+The following steps explain in detail how to proceed to build your SuiteCRM 8 application.
+
+1. Navigate to the directory on the web server in which the SuiteCRM 8 directory is located
+
+2. Run `composer install` or for a production environment `composer install –no-dev` in the root directory.
+
+3. Run `yarn install` in the root directory also.
+
+4. Run the legacy theme compile
+
+5. /vendor/bin/pscss -s compressed public/legacy/themes/suite8/css/Dawn/style.scss > public/legacy/themes/suite8/css/Dawn/style.css
+
+6. Then set permissions (the permissions shown are just a guide your permissions may vary based on your setup).
+
+7. find . -type d -not -perm 2775 -exec chmod 2775 {} \; 2 ​ 3 find . -type f -not -perm 0644 -exec chmod 0644 {} \; 4 ​ 5 find . \! -user www-data -exec chown www-data:www-data {} \; 6 ​ 7 chmod +x bin/console
+
+8. Run `./bin/console suitecrm:app:install` (you are also on this line able to add the username and such, e.g. -u <admin_username>).
+****** Need to remind user that this is an empty, toss away database****
+
+
+9. Run `yarn run build:common` or `yarn run build-dev:common` (for a development environment).
+
+10. Run `yarn run build:core` or `yarn run build-dev:core` (for a development environment).
+
+11. Run `yarn run build:shell` or `yarn run build-dev:shell` (for a development environment).
+
+12. Run `composer dumpautoload`
+
+13. Re-run permissions (again, the permissions shown are just a guide your permissions may be different based on your setup).
+
+14. Set your web sever `DocumentRoot` to `/{root}/{suitecrm-8-dir}/public`.
+This is normally found within `/etc/apache2/sites-available/applications.conf`
+
+After completing these steps you can navigate your browser to the SuiteCRM 8 login page:
+
+http://<yourServer>/<yourSuiteCRM_8_Directory>/
+
+Login using your admin username and password has detailed in the previous steps.
+Confirm that the application is functional and there is no obvious errors.
+If you are unable to navigate the application or you can not see the Login screen then please begin from this section again or reach out to the community for support.
+
+Download Migration package and apply it to your SuiteCRM 7.12.x instance
+
+Once you have successfully built your SuiteCRM 8 instance and upgraded your SuiteCRM 7 instance to SuiteCRM 7.12.x, you will need to download and install the dedicated SuiteCRM 7 to SuiteCRM 8 migration package within your SuiteCRM 7 instance following the Upgrading documentation found here [https://docs.suitecrm.com/admin/installation-guide/upgrading/#_perform_update].
+
+Visit the project's website to download the SuiteCRM 7 to SuiteCRM 8 migration package [link here].
+
+Upload and install the migration package via your instance's Upgrade Wizard.
+
+Move SuiteCRM 7 instance onto SuiteCRM 8 folder structure
+
+After you have applied the SuiteCRM 7 to SuiteCRM 8 migration package to your SuiteCRM 7 instance you will need to move the entire SuiteCRM 7 folder structure into the new SuiteCRM 8 architecture.
+
+1. Locate the `legacy` folder within the SuiteCRM 8 instance `<SuiteCRM-8-path>/public/legacy`.
+If followed the previous steps of installing and building SuiteCRM 8 then this folder would contain a fresh instance of SuiteCRM 7.12.x.
+
+2. We want to either remove all the files within `public/legacy` or remove the folder `public/legacy` and recreate it.
+At the end of this step you should have an empty `public/legacy` folder that we will use to move your existing SuiteCRM 7 instance into.
+
+3. Move your current SuiteCRM 7 files from its root directory into the SuiteCRM 8  `<SuiteCRM-8-path>/public/legacy` folder.
+
+If using Linux you can use the following move command via command line.
+
+`mv {Suite-7 dir}/* {Suite-8 dir}/public/legacy`
+
+4. Set the correct permissions on the SuiteCRM 8 directory (Linux)
+
+5. Set the database configuration for SuiteCRM 8 instance.
+Locate the `env.local` file within the SuiteCRM 8 root directory and edit the DATABASE_URL variable to match your SuiteCRM 7 database's:
+
+db_host_name db_user_name db_password db_post db_name db_port
+
+7. Remove legacy composer references and libraries.
+Navigate to `public/legacy`  and remove both `composer.lock` and `composer.json` files.
+You need to also delete the vendor folder within `public/legacy`.
+
+SuiteCRM 8 has its own composer to manage it's packages which will also serve the SuiteCRM 7 legacy instance.
+
+*Note: If you have any customisations to the legacy composer file you will need to manually bring these across to the Suite-8 composer file before deletion.
+
+8. You should now be able to log into the SuiteCRM 8 instance and set the SuiteCRM 8 theme as default.
+Launch your browser and enter the following URL:
+
+http://<yourServer>/<yourSuiteCRM8Directory>/
+
+If you can not access the login page or you are unable to log in then re-try following the above steps else raise an issue on the SuiteCRM forums and one of our team can assist.
+
+Once you have logged in visit: Profile → Themes, and update your theme from SuiteP to Suite8 and save.
+
+There are known issues with themes when migrating, if you still see issues then re-run the legacy theme compiler:
+
+`/vendor/bin/pscss -s compressed public/legacy/themes/suite8/css/Dawn/style.scss > public/legacy/themes/suite8/css/Dawn/style.css`
+
+Once all these steps have been completed, you have successfully migrated from SuiteCRM 7 to SuiteCRM 8.
+
+After completing the steps above navigate your browser to the SuiteCRM 8  URL.
+This may ask you to log in again.
+Be sure to use the username and password of your production database.
+Navigate the application and confirm that it is functional and both module data and record data are also accurate.
+If you are missing anything please check logs.
+
+== Common / known Issues
+
+1. Issues when navigating
+
+SuiteCRM 8 maps legacy URLs but the URLs may become truncated and cause 404 page errors.
+
+2. Duplicate of SuiteCRM 7 and SuiteCRM 8 theme issue
+
+On initial log in for first time, the SuiteCRM 7 navigation and layout may be duplicated within the SuiteCRM 8 page layout.
+Steps to resolve this are detailed in Step 8 of Move SuiteCRM 7 instance onto SuiteCRM 8 folder structure section.
+
+
+
+
