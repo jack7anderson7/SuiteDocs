@@ -109,11 +109,12 @@ The following steps explain in detail how to proceed to build your SuiteCRM 8 ap
 
 6. Then set permissions (the permissions shown are just a guide your permissions may vary based on your setup).
 
-7. find . -type d -not -perm 2775 -exec chmod 2775 {} \; 2 ​ 3 find . -type f -not -perm 0644 -exec chmod 0644 {} \; 4 ​ 5 find . \! -user www-data -exec chown www-data:www-data {} \; 6 ​ 7 chmod +x bin/console
+7. find . -type d -not -perm 2775 -exec chmod 2775 {};
+find . -type f -not -perm 0644 -exec chmod 0644 {} \;
+find . ! -user www-data -exec chown www-data:www-data {} \;
+chmod +x bin/console
 
 8. Run `./bin/console suitecrm:app:install` (you are also on this line able to add the username and such, e.g. -u <admin_username>).
-****** Need to remind user that this is an empty, toss away database****
-
 
 9. Run `yarn run build:common` or `yarn run build-dev:common` (for a development environment).
 
@@ -138,7 +139,7 @@ If you are unable to navigate the application or you can not see the Login scree
 
 Download Migration package and apply it to your SuiteCRM 7.12.x instance
 
-Once you have successfully built your SuiteCRM 8 instance and upgraded your SuiteCRM 7 instance to SuiteCRM 7.12.x, you will need to download and install the dedicated SuiteCRM 7 to SuiteCRM 8 migration package within your SuiteCRM 7 instance following the Upgrading documentation found here [https://docs.suitecrm.com/admin/installation-guide/upgrading/#_perform_update].
+Once you have successfully built your SuiteCRM 8 instance and upgraded your SuiteCRM 7 instance to SuiteCRM 7.12.x, you will need to download and install the dedicated SuiteCRM 7 to SuiteCRM 8 migration package within your SuiteCRM 7 instance following the Upgrading documentation found here[https://docs.suitecrm.com/admin/installation-guide/upgrading/#_perform_update].
 
 Visit the project's website to download the SuiteCRM 7 to SuiteCRM 8 migration package [link here].
 
@@ -162,7 +163,7 @@ If using Linux you can use the following move command via command line.
 
 5. Set the database configuration for SuiteCRM 8 instance.
 Locate the `env.local` file within the SuiteCRM 8 root directory and edit the DATABASE_URL variable to match your SuiteCRM 7 database's:
-`db_host_name db_user_name db_password db_post db_name db_port`
+`db_host_name, db_user_name, db_password, db_post, db_name, db_port`
 
 6. Remove legacy composer references and libraries.
 Navigate to `public/legacy`  and remove both `composer.lock` and `composer.json` files.
@@ -191,7 +192,7 @@ Be sure to use the username and password of your production database.
 Navigate the application and confirm that it is functional and both module data and record data are also accurate.
 If you are missing anything please check logs.
 
-== Common / known Issues
+=== Common / known Issues
 
 1. Issues when navigating
 SuiteCRM 8 maps legacy URLs but the URLs may become truncated and cause 404 page errors.
