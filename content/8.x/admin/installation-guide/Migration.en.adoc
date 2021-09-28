@@ -109,24 +109,24 @@ The following steps explain in detail how to proceed to build your SuiteCRM 8 ap
 
 6. Then set permissions (the permissions shown are just a guide your permissions may vary based on your setup).
 
-7. find . -type d -not -perm 2775 -exec chmod 2775 {};
-find . -type f -not -perm 0644 -exec chmod 0644 {} \;
-find . ! -user www-data -exec chown www-data:www-data {} \;
-chmod +x bin/console
+* `find . -type d -not -perm 2775 -exec chmod 2775 {};`
+* `find . -type f -not -perm 0644 -exec chmod 0644 {} \;`
+* `find . ! -user www-data -exec chown www-data:www-data {} \;`
+* `chmod +x bin/console`
 
-8. Run `./bin/console suitecrm:app:install` (you are also on this line able to add the username and such, e.g. -u <admin_username>).
+7. Run `./bin/console suitecrm:app:install` (you are also on this line able to add the username and such, e.g. -u <admin_username>).
 
-9. Run `yarn run build:common` or `yarn run build-dev:common` (for a development environment).
+8. Run `yarn run build:common` or `yarn run build-dev:common` (for a development environment).
 
-10. Run `yarn run build:core` or `yarn run build-dev:core` (for a development environment).
+9. Run `yarn run build:core` or `yarn run build-dev:core` (for a development environment).
 
-11. Run `yarn run build:shell` or `yarn run build-dev:shell` (for a development environment).
+10. Run `yarn run build:shell` or `yarn run build-dev:shell` (for a development environment).
 
-12. Run `composer dumpautoload`
+11. Run `composer dumpautoload`
 
-13. Re-run permissions (again, the permissions shown are just a guide your permissions may be different based on your setup).
+12. Re-run permissions (again, the permissions shown are just a guide your permissions may be different based on your setup).
 
-14. Set your web sever `DocumentRoot` to `/{root}/{suitecrm-8-dir}/public`.
+13. Set your web sever `DocumentRoot` to `/{root}/{suitecrm-8-dir}/public`.
 This is normally found within `/etc/apache2/sites-available/applications.conf`
 
 After completing these steps you can navigate your browser to the SuiteCRM 8 login page:
