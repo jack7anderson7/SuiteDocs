@@ -194,11 +194,9 @@ If you are missing anything please check logs.
 == Common / known Issues
 
 1. Issues when navigating
-
 SuiteCRM 8 maps legacy URLs but the URLs may become truncated and cause 404 page errors.
 
 2. Duplicate of SuiteCRM 7 and SuiteCRM 8 theme issue
-
 On initial log in for first time, the SuiteCRM 7 navigation and layout may be duplicated within the SuiteCRM 8 page layout.
 Steps to resolve this are detailed in Step 8 of Move SuiteCRM 7 instance onto SuiteCRM 8 folder structure section.
 
