@@ -32,6 +32,7 @@ _Released 29/09/2021_
 * Add Horizontal bar chart extensions to the Extension Framework
 * Add extension support for sidebar widgets to the Extension Framework
 * Add field logic extensions to the Extension Framework
+* Add Currency Field Implementation
 * Add widget reload on related Sub-panels
 * Fix enum default values
 * Fix Converting Leads - Links no longer point to legacy when opened in a new tab/window
