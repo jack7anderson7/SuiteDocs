@@ -58,6 +58,7 @@ _Released 29/09/2021_
 * Fix Convert Lead Styling Updated
 * Fix Admin Release Page Updated
 * Fix OAUTH2 Clients and tokens Page Updated
+
 ==== Known Issues
 
 * Install process may occasionally fail which would require the user to press 'proceed' again for the process to succeed
@@ -102,8 +103,6 @@ Please link:https://suitecrm.com/download[visit the official website] to find th
 To report any security issues please follow our Security Process and send them directly to us via email security@suitecrm.com
 
 '''
-
-
 
 == 8.0-beta-3
 
