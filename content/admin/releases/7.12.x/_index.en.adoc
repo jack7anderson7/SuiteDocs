@@ -27,6 +27,7 @@ _Released [date]_
 - MPDF License has found to no longer be compliant with OpenSource and due to this the system will default to a new engine.
 However, if you have an existing license with MPDF it will not be removed on upgrade.
 * PR: https://github.com/salesagility/SuiteCRM/pull/9185[9185^] - Noon Theme
+* PR: https://github.com/salesagility/SuiteCRM/pull/9298[9298^] - Implement TCPDFEngine
 * PR: https://github.com/salesagility/SuiteCRM/pull/9208[9208^] - Implement standard PDF Engines
 * PR: https://github.com/salesagility/SuiteCRM/pull/9187[9187^] - Composer 2.0
 * PR: https://github.com/salesagility/SuiteCRM/pull/9171[9171^] - Upgrade ElasticSearch to 7.x
@@ -36,6 +37,9 @@ However, if you have an existing license with MPDF it will not be removed on upg
 * PR: https://github.com/salesagility/SuiteCRM/pull/9095[9095^] - Consolidate global search settings (AOD, Basic)
 * PR: https://github.com/salesagility/SuiteCRM/pull/9083[9083^] - Update minimum required PHP to v7.3.0
 - This is the new minimum PHP version that is required for update.
+
+* Update Install Config/DB defaults - Set utf8mb4 as default charset, utf8mb4_general_ci as collation
+* Update Admin Panel - Made it clearer to find admin options.
 
 ==== icon:bug[] Bug Fixes
 
