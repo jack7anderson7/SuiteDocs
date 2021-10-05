@@ -35,18 +35,13 @@ However, if you have an existing license with MPDF it will not be removed on upg
 * PR: https://github.com/salesagility/SuiteCRM/pull/9170[9170^] - PHPUnit/Codeception Upgrade
 * PR: https://github.com/salesagility/SuiteCRM/pull/9159[9159^] - Implement standard SearchEngines
 * PR: https://github.com/salesagility/SuiteCRM/pull/9095[9095^] - Consolidate global search settings (AOD, Basic)
-* PR: https://github.com/salesagility/SuiteCRM/pull/9083[9083^] - Update minimum required PHP to v7.3.0
-- This is the new minimum PHP version that is required for update.
 
-* Update Install Config/DB defaults - Set utf8mb4 as default charset, utf8mb4_general_ci as collation
-* Update Admin Panel - Made it clearer to find admin options.
+==== Other Notable Changes
 
-==== icon:bug[] Bug Fixes
-
-* PR: https://github.com/salesagility/SuiteCRM/pull/9188[9188^] - Fix PDF_Lib constructors
-* PR: https://github.com/salesagility/SuiteCRM/pull/9186[9186^] - Fix missing default config values
-* PR: https://github.com/salesagility/SuiteCRM/pull/9094[9094^] - Deprecate AOD (Lucene)
-
+* AOD (Lucene) has been Deprecated to removed in SuiteCRM 8.0
+* Fix missing default config values
+* Set utf8mb4 as default charset, utf8mb4_general_ci as collation
+* Update minimum required PHP to v7.3.0
 
 === icon:heart[] Community
 
