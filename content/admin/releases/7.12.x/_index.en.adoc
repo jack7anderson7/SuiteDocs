@@ -36,12 +36,14 @@ However, if you have an existing license with MPDF it will not be removed on upg
 * PR: https://github.com/salesagility/SuiteCRM/pull/9159[9159^] - Implement standard SearchEngines
 * PR: https://github.com/salesagility/SuiteCRM/pull/9095[9095^] - Consolidate global search settings (AOD, Basic)
 
+
 ==== Other Notable Changes
 
 * AOD (Lucene) has been Deprecated to removed in SuiteCRM 8.0
-* Fix missing default config values
-* Set utf8mb4 as default charset, utf8mb4_general_ci as collation
-* Update minimum required PHP to v7.3.0
+* All default config value now set on install
+* utf8mb4charset and utf8mb4_general_ci collation now the default on MySQL Databases on new installs
+* PR: https://github.com/salesagility/SuiteCRM/pull/9083[9083^] - Update minimum required PHP to v7.3.0
+
 
 === icon:heart[] Community
 
